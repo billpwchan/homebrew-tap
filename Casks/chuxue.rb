@@ -13,13 +13,13 @@ cask "chuxue" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Chuxue.app"
 
   # Open source and ad-hoc signed, not notarised: clear the download quarantine so it opens.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Chuxue.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "Chuxue.app"], base: :appdir
   end
 
   uninstall quit: "art.billpwchan.chuxue"
