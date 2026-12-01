@@ -19,7 +19,7 @@ cask "chuxue" do
 
   # Open source and ad-hoc signed, not notarised: clear the download quarantine so it opens.
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "Chuxue.app"], base: :appdir
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Chuxue.app"]
   end
 
   uninstall quit: "art.billpwchan.chuxue"
