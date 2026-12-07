@@ -1,11 +1,11 @@
 cask "chuxue" do
-  version "1.0.0"
-  sha256 "d91577d6365f0b77675cc50f857d58a17e43a76120dfa2ba335823e703aaa860"
+  version "2.0.1"
+  sha256 "6656344b97b24f137c5f884d756d8123a4708d79bb7fda3b080759ccfccacc1e"
 
   url "https://github.com/billpwchan/chuxue/releases/download/v#{version}/Chuxue-#{version}.dmg"
   name "Chuxue"
   name "初雪"
-  desc "Snow that settles on the Dock and your windows, with snowmen who throw back"
+  desc "Seasons and festivals on the desktop, with someone living on the Dock"
   homepage "https://github.com/billpwchan/chuxue"
 
   livecheck do
