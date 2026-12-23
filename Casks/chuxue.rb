@@ -1,6 +1,6 @@
 cask "chuxue" do
-  version "2.1.2"
-  sha256 "76cf9a1a6822f678cd71aa88fba37ab6e46e31e697c95167c9c7264ffc07409a"
+  version "2.1.3"
+  sha256 "b80024405a93ff912f2e93ab5404e82fd2525ba4f0d3edf466a1dbc8e6b04572"
 
   url "https://github.com/billpwchan/chuxue/releases/download/v#{version}/Chuxue-#{version}.dmg"
   name "Chuxue"
